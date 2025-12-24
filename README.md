@@ -15,4 +15,5 @@ If you are developing a production application, we recommend using TypeScript wi
 "# Clynix-policies" 
 "# Clynix" 
 "# clynix-policies" 
-"# Redemly-policies" 
+"# musti-vibes-policies" 
+"# Musti-Vibes-policies" 
