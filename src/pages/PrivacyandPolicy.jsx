@@ -8,9 +8,9 @@ const PrivacyAndPolicy = () => {
           {/* Header */}
           <div className="text-center mb-5">
             <h1
-              className="display-4 fw-bold mb-3"
+              className="display-4 fw-bold mb-3 text-white"
               style={{
-                background: "linear-gradient(135deg, #ff6a00, #ff2d55)",
+                background: "linear-gradient(135deg, #6a11cb 0%, #2575fc 100%)",
                 WebkitBackgroundClip: "text",
                 WebkitTextFillColor: "transparent",
               }}
@@ -34,13 +34,13 @@ const PrivacyAndPolicy = () => {
                   <span className="number-badge me-3">1</span> Introduction
                 </h4>
                 <p>
-                  Welcome to <strong>Redemly</strong> (“we”, “our”, “us”). Redemly is a reward-based
-                  discount platform that allows users to spin wheels to earn coins, redeem coupons,
-                  view nearby vendor offers, attempt quizzes, and explore fun facts and news.
+                  Welcome to <strong>Musti Vibes</strong> ("we", "our", "us"). Musti Vibes is a social 
+                  connection platform that allows users to create rooms, join group audio/video calls, 
+                  connect with friends, and share memories through various interactive features.
                 </p>
                 <p>
                   This Privacy Policy describes how we collect, use, and protect your personal data
-                  when you use the <strong>Redemly App</strong>.
+                  when you use the <strong>Musti Vibes App</strong>.
                 </p>
               </div>
             </div>
@@ -54,25 +54,30 @@ const PrivacyAndPolicy = () => {
 
                 <h6 className="fw-semibold mt-3">a. Registration Information</h6>
                 <ul className="list-styled">
-                  <li>Full Name</li>
-                  <li>Email Address</li>
-                  <li>Phone Number</li>
-                  <li>Gender (For Calorie calculations)</li>
-                  <li>Date of Birth (Optional)</li>
-                  <li>City and Zip Code (For Providing offers for specific locations.)</li>
+                  <li>Mobile Number (for OTP verification)</li>
+                  <li>Full Name and Nick Name</li>
+                  <li>Gender</li>
+                  <li>Date of Birth</li>
+                  <li>Referral Code (optional)</li>
+                  <li>Selected Avatar</li>
+                  <li>Preferred Language</li>
                 </ul>
 
                 <h6 className="fw-semibold mt-3">b. App Activity Data</h6>
                 <ul className="list-styled">
-                  <li>Spin wheel results, quiz attempts, and earned coins</li>
-                  <li>Coupons viewed, saved, or redeemed from vendors</li>
-                  <li>Interactions with news and fun fact sliders</li>
+                  <li>Room creation and participation data</li>
+                  <li>Audio/Video call logs and durations</li>
+                  <li>Friends connections and interactions</li>
+                  <li>Shared memories and content</li>
+                  <li>Language preferences and settings</li>
                 </ul>
 
-                <h6 className="fw-semibold mt-3">c. Device and Location Data</h6>
+                <h6 className="fw-semibold mt-3">c. Technical Data</h6>
                 <ul className="list-styled">
-                  <li>Device model, OS version, app usage analytics</li>
-                  <li>Precise location for nearby vendor recommendations</li>
+                  <li>Device information (model, OS version)</li>
+                  <li>IP address and connection information</li>
+                  <li>App usage analytics and crash reports</li>
+                  <li>Audio/Video permissions usage</li>
                 </ul>
               </div>
             </div>
@@ -84,96 +89,137 @@ const PrivacyAndPolicy = () => {
                   <span className="number-badge me-3">3</span> How We Use Your Information
                 </h4>
                 <ul className="list-styled">
-                  <li>To deliver personalized coupons and local offers</li>
-                  <li>To manage your spins, rewards, and quiz points</li>
-                  <li>To improve app features and user experience</li>
-                  <li>To send notifications about updates and promotions</li>
+                  <li>To provide audio/video calling features</li>
+                  <li>To facilitate room creation and group interactions</li>
+                  <li>To personalize your experience based on language preferences</li>
+                  <li>To verify your identity through OTP authentication</li>
+                  <li>To connect you with friends and manage connections</li>
+                  <li>To improve app performance and user experience</li>
+                  <li>To send important notifications about your account</li>
                 </ul>
               </div>
             </div>
 
-            {/* 4. Information Sharing */}
+            {/* 4. Audio/Video Data Handling */}
             <div className="policy-card card border-0 shadow-sm mb-4">
               <div className="card-body p-4">
                 <h4 className="mb-3 d-flex align-items-center">
-                  <span className="number-badge me-3">4</span> Information Sharing
+                  <span className="number-badge me-3">4</span> Audio/Video Data Handling
                 </h4>
-                <p>We share data only with trusted entities:</p>
                 <ul className="list-styled">
-                  <li>Verified vendors for coupon redemption</li>
-                  <li>Analytics tools for performance tracking</li>
+                  <li>Audio and video calls are encrypted end-to-end</li>
+                  <li>We do not record or store your call content</li>
+                  <li>Call metadata (duration, participants) is stored for functionality</li>
+                  <li>You can report inappropriate content during calls</li>
+                  <li>All calls require participant consent</li>
+                </ul>
+              </div>
+            </div>
+
+            {/* 5. Information Sharing */}
+            <div className="policy-card card border-0 shadow-sm mb-4">
+              <div className="card-body p-4">
+                <h4 className="mb-3 d-flex align-items-center">
+                  <span className="number-badge me-3">5</span> Information Sharing
+                </h4>
+                <p>We share data only when necessary:</p>
+                <ul className="list-styled">
+                  <li>With other users during calls (audio/video streams)</li>
+                  <li>With room participants when you join a room</li>
+                  <li>With analytics providers for app improvement</li>
+                  <li>As required by law or legal process</li>
                 </ul>
                 <p className="mt-3">
-                  We <strong>never sell</strong> user data to third parties.
+                  We <strong>never sell</strong> your personal data to third parties.
                 </p>
               </div>
             </div>
 
-            {/* 5. Data Security */}
+            {/* 6. Data Security */}
             <div className="policy-card card border-0 shadow-sm mb-4">
               <div className="card-body p-4">
                 <h4 className="mb-3 d-flex align-items-center">
-                  <span className="number-badge me-3">5</span> Data Security
+                  <span className="number-badge me-3">6</span> Data Security
                 </h4>
                 <p>
-                  We implement robust security measures to protect your information from unauthorized
-                  access or misuse, including:
+                  We implement robust security measures including:
                 </p>
                 <ul className="list-styled">
-                  {/* <li>Secure HTTPS encryption</li> */}
-                  <li>Data encryption and secure cloud storage</li>
-                  <li>Regular audits and security testing</li>
+                  <li>End-to-end encryption for calls</li>
+                  <li>Secure OTP verification</li>
+                  <li>Regular security audits</li>
+                  <li>Data encryption at rest and in transit</li>
+                  <li>Access controls and authentication</li>
                 </ul>
               </div>
             </div>
 
-            {/* 6. Your Rights */}
+            {/* 7. Your Rights */}
             <div className="policy-card card border-0 shadow-sm mb-4">
               <div className="card-body p-4">
                 <h4 className="mb-3 d-flex align-items-center">
-                  <span className="number-badge me-3">6</span> Your Rights
+                  <span className="number-badge me-3">7</span> Your Rights
                 </h4>
                 <ul className="list-styled">
-                  <li>Access and update your personal data</li>
-                  <li>You can delete your account any time</li>
-                  {/* <li>Opt out of promotional notifications</li> */}
+                  <li>Access and update your profile information</li>
+                  <li>Delete your account and personal data</li>
+                  <li>Export your data</li>
+                  <li>Control notification preferences</li>
+                  <li>Manage friends and connections</li>
                 </ul>
                 <div className="mt-3 p-3 bg-light rounded">
                   <p className="mb-0">
-                    For Enquiries, contact us at:{" "}
+                    For account deletion or data requests, contact:{" "}
                     <a
-                      href="mailto:support.redemly@gmail.com?subject=Account%20Deletion%20Request"
+                      href="mailto:support@mustivibes.com?subject=Account%20Deletion%20Request"
                       className="fw-semibold text-decoration-none"
                     >
-                      support.redemly@gmail.com
+                      support@mustivibes.com
                     </a>
                   </p>
                 </div>
               </div>
             </div>
 
-            {/* 7. Updates */}
+            {/* 8. Children's Privacy */}
             <div className="policy-card card border-0 shadow-sm mb-4">
               <div className="card-body p-4">
                 <h4 className="mb-3 d-flex align-items-center">
-                  <span className="number-badge me-3">7</span> Updates to Policy
+                  <span className="number-badge me-3">8</span> Children's Privacy
                 </h4>
                 <p>
-                  Redemly may update this policy periodically. Continued use of the app after
-                  updates implies acceptance of the revised policy.
+                  Musti Vibes is not intended for users under 13 years of age. 
+                  We do not knowingly collect personal information from children under 13. 
+                  If we become aware that a child under 13 has provided us with personal 
+                  information, we will take steps to delete such information.
                 </p>
               </div>
             </div>
 
-            {/* 8. Contact */}
+            {/* 9. Updates */}
+            <div className="policy-card card border-0 shadow-sm mb-4">
+              <div className="card-body p-4">
+                <h4 className="mb-3 d-flex align-items-center">
+                  <span className="number-badge me-3">9</span> Updates to Policy
+                </h4>
+                <p>
+                  We may update this Privacy Policy periodically. We will notify you of 
+                  significant changes through the app or via email. Continued use of the 
+                  app after updates implies acceptance of the revised policy.
+                </p>
+              </div>
+            </div>
+
+            {/* 10. Contact */}
             <div className="policy-card card border-0 shadow-sm">
               <div className="card-body p-4">
                 <h4 className="mb-3 d-flex align-items-center">
-                  <span className="number-badge me-3">8</span> Contact Us
+                  <span className="number-badge me-3">10</span> Contact Us
                 </h4>
                 <ul className="list-styled">
-                  <li>📧 Email: support.redemly@gmail.com</li>
-                  <li>📞 Phone: +91-9666317749</li>
+                  <li>📧 Email: support@mustivibes.com</li>
+                  <li>📞 Phone: +91-9876543210</li>
+                  <li>📍 Address: Musti Vibes Inc., Mumbai, India</li>
                 </ul>
               </div>
             </div>
@@ -189,13 +235,13 @@ const PrivacyAndPolicy = () => {
           justify-content: center;
           width: 32px;
           height: 32px;
-          background: linear-gradient(135deg, #ff6a00, #ff2d55);
+          background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
           color: #fff;
           border-radius: 50%;
           font-weight: bold;
         }
         .policy-card {
-          border-left: 4px solid #ff6a00;
+          border-left: 4px solid #6a11cb;
           transition: 0.3s ease;
         }
         .policy-card:hover {
@@ -214,8 +260,26 @@ const PrivacyAndPolicy = () => {
           content: "•";
           position: absolute;
           left: 0.5rem;
-          color: #ff6a00;
+          color: #6a11cb;
           font-weight: bold;
+        }
+        @media (max-width: 768px) {
+          .display-4 {
+            font-size: 2.2rem;
+          }
+        }
+        @media (max-width: 576px) {
+          .display-4 {
+            font-size: 1.8rem;
+          }
+          .card-body {
+            padding: 1.25rem !important;
+          }
+          .number-badge {
+            width: 28px;
+            height: 28px;
+            font-size: 14px;
+          }
         }
       `}</style>
     </div>
