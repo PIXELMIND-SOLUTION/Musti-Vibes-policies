@@ -10,6 +10,7 @@ const navigate = useNavigate();
                     <button className="btn btn-lg btn-info m-2" onClick={()=>navigate('/privacy-and-policy')}>PrivacyAndPolicy</button>
                     <button className="btn btn-lg btn-info m-2" onClick={()=>navigate('/terms-and-conditions')}>TermsandConditions</button>
                     <button className="btn btn-lg btn-info m-2" onClick={()=>navigate('/support')}>Support</button>
+                    <button className="btn btn-lg btn-info m-2" onClick={()=>navigate('/child-safety-standards')}>ChildSafetyStandards</button>
                 </div>
             </div>
         </>
