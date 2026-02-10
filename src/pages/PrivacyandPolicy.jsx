@@ -18,7 +18,10 @@ const PrivacyAndPolicy = () => {
               Privacy Policy
             </h1>
 
-            <p className="text-muted">Effective Date: 05/11/2025</p>
+            <p className="text-muted">
+              Effective Date: {new Date().toLocaleDateString()}
+            </p>
+
             <div
               className="divider mx-auto bg-gradient-primary"
               style={{ width: "80px", height: "4px", borderRadius: "2px" }}
@@ -34,8 +37,8 @@ const PrivacyAndPolicy = () => {
                   <span className="number-badge me-3">1</span> Introduction
                 </h4>
                 <p>
-                  Welcome to <strong>Musti Vibes</strong> ("we", "our", "us"). Musti Vibes is a social 
-                  connection platform that allows users to create rooms, join group audio/video calls, 
+                  Welcome to <strong>Musti Vibes</strong> ("we", "our", "us"). Musti Vibes is a social
+                  connection platform that allows users to create rooms, join group audio/video calls,
                   connect with friends, and share memories through various interactive features.
                 </p>
                 <p>
@@ -188,9 +191,9 @@ const PrivacyAndPolicy = () => {
                   <span className="number-badge me-3">8</span> Children's Privacy
                 </h4>
                 <p>
-                  Musti Vibes is not intended for users under 13 years of age. 
-                  We do not knowingly collect personal information from children under 13. 
-                  If we become aware that a child under 13 has provided us with personal 
+                  Musti Vibes is not intended for users under 13 years of age.
+                  We do not knowingly collect personal information from children under 13.
+                  If we become aware that a child under 13 has provided us with personal
                   information, we will take steps to delete such information.
                 </p>
               </div>
@@ -203,8 +206,8 @@ const PrivacyAndPolicy = () => {
                   <span className="number-badge me-3">9</span> Updates to Policy
                 </h4>
                 <p>
-                  We may update this Privacy Policy periodically. We will notify you of 
-                  significant changes through the app or via email. Continued use of the 
+                  We may update this Privacy Policy periodically. We will notify you of
+                  significant changes through the app or via email. Continued use of the
                   app after updates implies acceptance of the revised policy.
                 </p>
               </div>

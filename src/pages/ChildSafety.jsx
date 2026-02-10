@@ -8,6 +8,7 @@ const ChildSafetyStandards = () => {
       <div className="text-center mb-4">
         <h1 className="fw-bold">Child Safety Standards</h1>
         <p className="text-muted">Musti Vibes</p>
+        <p className="text-muted">Effective Date: {new Date().toLocaleDateString()}</p>
       </div>
 
       {/* Intro */}

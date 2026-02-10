@@ -17,7 +17,7 @@ const TermsAndConditions = () => {
             >
               Terms and Conditions
             </h1>
-            <p className="text-muted">Effective Date: 05/11/2025</p>
+            <p className="text-muted">Effective Date: {new Date().toLocaleDateString()}</p>
             <div
               className="divider mx-auto bg-gradient-primary"
               style={{ width: "80px", height: "4px", borderRadius: "2px" }}
