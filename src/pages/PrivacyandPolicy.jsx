@@ -64,6 +64,7 @@ const PrivacyAndPolicy = () => {
                   <li>Referral Code (optional)</li>
                   <li>Selected Avatar</li>
                   <li>Preferred Language</li>
+                  <li>Only Appliable for 18+ users only</li>
                 </ul>
 
                 <h6 className="fw-semibold mt-3">b. App Activity Data</h6>
@@ -191,9 +192,9 @@ const PrivacyAndPolicy = () => {
                   <span className="number-badge me-3">8</span> Children's Privacy
                 </h4>
                 <p>
-                  Musti Vibes is not intended for users under 13 years of age.
-                  We do not knowingly collect personal information from children under 13.
-                  If we become aware that a child under 13 has provided us with personal
+                  Musti Vibes is not intended for users under 18 years of age.
+                  We do not knowingly collect personal information from children under 18.
+                  If we become aware that a child under 18 has provided us with personal
                   information, we will take steps to delete such information.
                 </p>
               </div>
